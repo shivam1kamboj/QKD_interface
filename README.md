@@ -1,3 +1,5 @@
+# QKD Interface: BB84 Simulator with Eavesdropper Detection
+
 To make quantum key distribution (QKD) more accessible, I developed a web-based simulation using Flask and HTML/Jinja2, with Cirq handling quantum circuit simulations in the backend.
 
 ## Installation
@@ -7,7 +9,7 @@ To set up the project locally:
 3. Navigate to directory QKD_interface
 4. Run `python app.py` in your terminal to start the Flask server
 
-The Jupyter file QKD.ipynb in this project is used for debugging. You can either discard this file or use it to take this QKD project to next level. 
+The Jupyter notebook `QKD.ipynb` was used for development and debugging.
 
 ## Eve's Interception in Quantum Key Distribution
 
